@@ -1,0 +1,57 @@
+.contact-us {
+
+    @include mobile-above {
+        padding: 60px 100px 80px;
+        background-color: var(--color-gray);
+        border-radius: var(--border-radius-large);
+    }
+
+    &__form {
+
+        @include tablet-above {
+            max-width: 556px;
+        }
+
+        @include mobile-above {
+            row-gap: 40px;
+        }
+    }
+
+    &__form,
+    &__body {
+        display: flex;
+        flex-direction: column;
+    }
+
+    &__request-types,
+    &__body {
+        @include mobile {
+            background-color: var(--color-gray);
+        }
+    }
+
+    &__request-types {
+        @include mobile {
+            padding: 40px 52px 36px;
+            border-radius: var(--border-radius-large) var(--border-radius-large) 0 0;
+        }
+    }
+
+    &__body {
+        row-gap: 25px;
+
+    }
+
+    &__body {
+        @include mobile {
+            row-gap: 20px;
+            padding: 10px 30px 50px;
+            border-radius: 0 0 var(--border-radius-large) var(--border-radius-large);
+            margin-bottom: 30px;
+        }
+    }
+
+
+
+
+}
